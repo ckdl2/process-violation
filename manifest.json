@@ -1,6 +1,6 @@
 {
   "name": "Process Violation Reporting System (CKDL-2)",
-  "short_name": "Process Viol. CKDL-2",
+  "short_name": "Process Violation CKDL-2",
   "id": "./index.html",
   "start_url": "./index.html",
   "scope": "./",
